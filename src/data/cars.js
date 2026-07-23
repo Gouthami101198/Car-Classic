@@ -1,0 +1,88 @@
+const cars = [
+  {
+    id: 1,
+    image: "/images/car1.png",
+    name: "1967 Toyota 2000GT",
+    price: "$89,000",
+    mileage: "14,300 miles",
+  },
+  {
+    id: 2,
+    image: "/images/car2.png",
+    name: "1967 Toyota 2000GT",
+    price: "$86,700",
+    mileage: "14,900 miles",
+  },
+  {
+    id: 3,
+    image: "/images/car3.png",
+    name: "1967 Toyota 2000GT",
+    price: "$92,000",
+    mileage: "13,700 miles",
+  },
+  {
+    id: 4,
+    image: "/images/car4.png",
+    name: "1967 Toyota 2000GT",
+    price: "$80,700",
+    mileage: "15,000 miles",
+  },
+  {
+    id: 5,
+    image: "/images/car5.png",
+    name: "1967 Toyota 2000GT",
+    price: "$76,300",
+    mileage: "14,300 miles",
+  },
+  {
+    id: 6,
+    image: "/images/car6.png",
+    name: "More Retro Cars",
+    price: "",
+    mileage: "225 more cars",
+  },
+  {
+    id: 7,
+    image: "/images/car1.png",
+    name: "1967 Toyota 2000GT",
+    price: "$89,000",
+    mileage: "14,300 miles",
+  },
+  {
+    id: 8,
+    image: "/images/car2.png",
+    name: "1967 Toyota 2000GT",
+    price: "$86,700",
+    mileage: "14,900 miles",
+  },
+  {
+    id: 9,
+    image: "/images/car3.png",
+    name: "1967 Toyota 2000GT",
+    price: "$92,000",
+    mileage: "13,700 miles",
+  },
+  {
+    id: 10,
+    image: "/images/car4.png",
+    name: "1967 Toyota 2000GT",
+    price: "$80,700",
+    mileage: "15,000 miles",
+  },
+  {
+    id: 11,
+    image: "/images/car5.png",
+    name: "1967 Toyota 2000GT",
+    price: "$76,300",
+    mileage: "14,300 miles",
+  },
+  {
+    id: 12,
+    image: "/images/car6.png",
+    name: "More Retro Cars",
+    price: "",
+    mileage: "225 more cars",
+  },
+];
+
+export default cars;

@@ -1,0 +1,111 @@
+.carInfo{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    margin-top:70px;
+}
+
+.carInfo-left{
+    border-top:1px solid #ddd;
+    padding-top:30px;
+}
+
+.carInfo-left h2{
+    font-size:34px;
+    color:#333;
+}
+
+.price{
+    display:inline-block;
+    margin:20px 0 40px;
+    padding:10px 26px;
+    border:1px solid #ccc;
+    border-radius:30px;
+    font-weight:600;
+}
+
+.specs{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.spec{
+    display:flex;
+    flex-direction:column;
+}
+
+.spec span{
+    color:#999;
+    font-size:14px;
+    margin-bottom:8px;
+}
+
+.spec strong{
+    color:#333;
+    font-size:16px;
+}
+
+.rentBtn{
+    margin-top:60px;
+    width:180px;
+    height:50px;
+
+    border:none;
+    border-radius:30px;
+
+    background:#222;
+    color:#fff;
+
+    font-size:16px;
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.rentBtn:hover{
+    background:#000;
+}
+
+.carInfo-right{
+    border-top:1px solid #ddd;
+    padding-top:30px;
+}
+
+.carInfo-right h2{
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.carInfo-right h5{
+    margin-bottom:20px;
+    color:#666;
+}
+
+.carInfo-right p{
+    color:#666;
+    line-height:1.9;
+    margin-bottom:20px;
+    text-align:justify;
+}
+
+@media(max-width:992px){
+
+.carInfo{
+grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+.specs{
+grid-template-columns:1fr;
+}
+
+.carInfo-left h2,
+.carInfo-right h2{
+font-size:28px;
+}
+
+}

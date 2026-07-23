@@ -1,0 +1,134 @@
+/* ==========================
+   CAR DETAILS PAGE
+========================== */
+
+.car-details {
+  width: 100%;
+  background: #f8f6f2;
+  padding: 60px 0 100px;
+}
+
+.car-container {
+  width: 92%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ==========================
+   PAGE TITLE
+========================== */
+
+.car-title {
+  font-size: 92px;
+  font-weight: 700;
+  color: #070707;
+  line-height: 1;
+  letter-spacing: -3px;
+  margin-bottom: 45px;
+}
+
+/* ==========================
+   SPACING
+========================== */
+
+.car-gallery {
+  margin-bottom: 70px;
+}
+
+.car-info {
+  margin-top: 70px;
+}
+
+/* ==========================
+   NOT FOUND
+========================== */
+
+.car-not-found {
+  min-height: 70vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.car-not-found h1 {
+  font-size: 60px;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.car-not-found p {
+  color: #666;
+  font-size: 18px;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 1200px) {
+
+  .car-title {
+    font-size: 72px;
+  }
+
+}
+
+@media (max-width: 992px) {
+
+  .car-details {
+    padding: 50px 0 80px;
+  }
+
+  .car-container {
+    width: 94%;
+  }
+
+  .car-title {
+    font-size: 56px;
+    margin-bottom: 35px;
+    letter-spacing: -2px;
+  }
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px) {
+
+  .car-details {
+    padding: 40px 0 60px;
+  }
+
+  .car-title {
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+  }
+
+  .car-not-found h1 {
+    font-size: 36px;
+  }
+
+  .car-not-found p {
+    font-size: 16px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .car-container {
+    width: 95%;
+  }
+
+  .car-title {
+    font-size: 30px;
+  }
+
+}

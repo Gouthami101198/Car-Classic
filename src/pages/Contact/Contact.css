@@ -1,0 +1,95 @@
+.contact-page {
+  background: #f8f6f2;
+  padding: 60px 0 100px;
+}
+
+.contact-container {
+  width: 92%;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.contact-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 70px;
+}
+
+.contact-left h1 {
+  font-size: 110px;
+  line-height: 1;
+  color: #222;
+}
+
+.contact-right {
+  text-align: left;
+}
+
+.contact-right h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.contact-right p {
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.contact-right button {
+  background: #222;
+  color: white;
+  border: none;
+  padding: 16px 38px;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.contact-right button:hover {
+  background: black;
+}
+
+.map-section {
+  margin-top: 40px;
+}
+
+.map-section img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+@media (max-width:992px) {
+
+.contact-top {
+  flex-direction: column;
+  gap: 40px;
+}
+
+.contact-left h1 {
+  font-size: 72px;
+}
+
+.contact-right h2 {
+  font-size: 32px;
+}
+
+}
+
+@media (max-width:768px) {
+
+.contact-left h1 {
+  font-size: 52px;
+}
+
+.contact-right h2 {
+  font-size: 28px;
+}
+
+.contact-right button {
+  width: 100%;
+}
+
+}
